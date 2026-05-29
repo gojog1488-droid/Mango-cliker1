@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+    <title>Mango Clicker 1488</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="game-container">
+    <div class="hero">
+        <h1>🥭 MANGO CLICKER 1488 🥭</h1>
+        <p>нажми на манго — стань легендой</p>
+    </div>
+
+    <div class="mango-photo" id="mangoClickArea">
+        <img class="mango-img" id="mangoImage" 
+             src="https://upload.wikimedia.org/wikipedia/commons/9/90/Mango_%28Mangifera_indica%29_photo_by_me_and_raf_2.jpg" 
+             alt="Манго">
+    </div>
+
+    <div class="stats-panel">
+        <div class="stat-card">
+            <span>🍍 МАНГО</span>
+            <div class="value" id="counter">0</div>
+        </div>
+        <div class="stat-card">
+            <span>⚡ СИЛА КЛИКА</span>
+            <div class="value" id="perClick">1</div>
+        </div>
+    </div>
+
+    <div class="tabs">
+        <button class="tab-btn active" id="tabUpgradesBtn">📦 УЛУЧШЕНИЯ</button>
+        <button class="tab-btn" id="tabMultipliersBtn">✨ МНОЖИТЕЛИ</button>
+        <button class="tab-btn" id="tabAutoBtn">🤖 АВТОКЛИКЕР</button>
+    </div>
+
+    <div id="tab-upgrades" class="shop-grid">
+        <div class="card" id="upgradePlusOneBtn">
+            <div class="card-title">➕ +1 КЛИК</div>
+            <div class="card-price">50 🥭</div>
+            <div class="card-desc">Увеличивает силу клика на 1</div>
+        </div>
+    </div>
+
+    <div id="tab-multipliers" class="shop-grid" style="display: none;"></div>
+
+    <div id="tab-autoclicker" class="shop-grid" style="display: none;">
+        <div class="card" id="autoClickerCard">
+            <div class="card-title">🤖 АВТОКЛИКЕР</div>
+            <div class="card-price">148 867 🥭</div>
+            <div class="card-desc">Автоматический сбор манго каждую секунду</div>
+            <div class="limit-badge" id="autoStatus">💤 Не куплен</div>
+        </div>
+    </div>
+
+    <footer>
+        🍹 жми на манго | множители ограничены | 1488
+    </footer>
+</div>
+
+<audio id="clickSound" preload="auto">
+    <source src="click.mp3" type="audio/mpeg">
+</audio>
+
+<script src="script.js"></script>
+</body>
+</html>
